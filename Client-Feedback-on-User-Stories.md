@@ -1,0 +1,2 @@
+### Feedback by the client-
+The client has requested that we decompose the existing user story into multiple smaller user stories, as the current version encompasses several functionalities within a single account.
