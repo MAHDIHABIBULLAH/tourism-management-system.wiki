@@ -1,0 +1,5 @@
+### Meeting-1 25/08/2023(11:20 AM)
+We had a team meeting after the client meeting and reconfirmed our roles what each person will be doing to make sure everyone is happy with the roles that they got. Each member chose a persona to build a user story according to the needs of the client(empathize and define). After that we test the ideas by conveying it to the client and getting his feedback.
+
+### Meeting-2 31/08/2023 (4:30 PM)
+We had a team meeting at Otago Polytech to catch up on what everyone was doing and does it align with the client's needs. We discussed how we will get to the phase of prototyping and steps that we have been following. We checked if everyone has made user stories in milestones on git-hub and linked issues related to the user story so that we can start the coding by creating branches for each user story to manage and track the flow of the development phase, in order to have a prototype for the next client meeting.
