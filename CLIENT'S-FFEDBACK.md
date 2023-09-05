@@ -13,3 +13,9 @@ Friday 01/09/23
 
 My team and I had a meeting with Mr:Malkin and got a feedback for the user stories and he told us that few them is epic user stories and needs to be broken down a bit more and set a meeting with us to have a look at the prototype on 04/09/23 Monday at 11:30am
 
+The team recently held a meeting with our client, Mr.Malkin, during which he had the opportunity to experience the prototype we've been diligently developing for his tourism business management system. My primary responsibility was crafting an interface tailored to the needs of the driver persona. This interface handles various functions, including tracking participant counts, generating reports for stakeholders, and facilitating communication with the vehicle company to allocate additional vehicles if the participant count exceeds the initial booking. Mr. Malkin expressed his satisfaction and appreciation for the prototype, commending both Mayank and me for our work on the driver interface.
+
+Krittapas's took charge of the receptionist persona, creating a system that enables the storage of customer information such as first and last names along with contact details. This system also offers functionality for updating customer details and displaying customer information. The client was equally pleased with Krittapas's work on the receptionist interface and provided positive feedback on the prototype.
+
+Meanwhile, Daniel was focused on developing the menu system within the prototype to efficiently manage the various persona options. Overall, Mr. Malkin conveyed his high level of satisfaction with the prototype and applauded our team's dedicated efforts and hard work in its development.
+
